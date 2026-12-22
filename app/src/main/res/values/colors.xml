@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="frost_bg_dark">#FF0A0F1C</color>
+    <color name="frost_bg_light">#FFF3F7FC</color>
+    <color name="frost_icon_bg">#FF0E2A47</color>
+</resources>
